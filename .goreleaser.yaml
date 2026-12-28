@@ -116,7 +116,7 @@ release:
   footer: |
     ---
     **Channels:**
-    - Homebrew: `brew install mailtrap/local/mailtrap-local`
+    - Homebrew: `brew install mailtrap-local`
     - Nix:      `nix run github:mailtrap/mailtrap-nur#mailtrap-local`
     - Snap:     `sudo snap install mailtrap-local`
     - Docker:   `docker run -p 3535:3535 -p 3550:3550 mailtrap/mailtrap-local:{{ .Tag }}`

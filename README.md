@@ -45,13 +45,18 @@ Browse caught messages, preview rendered HTML, and inspect client compatibility 
 ### Homebrew (macOS / Linux)
 
 ```sh
-brew tap mailtrap/local
-brew trust --formula mailtrap/local/mailtrap-local
 brew install mailtrap-local
 brew services start mailtrap-local
 ```
 
 Then open **http://127.0.0.1:3550** and point your app's SMTP client at **127.0.0.1:3535**.
+
+On Intel Macs and older macOS versions, Homebrew builds from source, which takes longer. To skip the build, install the prebuilt version from [our tap](https://github.com/mailtrap/homebrew-local) instead:
+
+```sh
+brew install mailtrap/local/mailtrap-local
+brew services start mailtrap/local/mailtrap-local
+```
 
 ### Snap (Ubuntu)
 
@@ -173,7 +178,7 @@ mailtrap-local/
 └── .github/workflows/       # ci.yml + release.yml
 ```
 
-The Homebrew formula lives in `mailtrap/homebrew-local`; the Nix package lives in `mailtrap/mailtrap-nur`. `goreleaser` opens a PR in each on every tag, and also packs/uploads Snap Store packages.
+The Homebrew formula lives in [`homebrew-core`](https://github.com/Homebrew/homebrew-core/blob/HEAD/Formula/m/mailtrap-local.rb); Homebrew's autobump picks up new releases, so a tag normally needs no action; changes to the build steps may need a formula PR there. The Homebrew tap (`mailtrap/homebrew-local`) and the Nix package (`mailtrap/mailtrap-nur`) are updated by PRs that `goreleaser` opens on every tag; it also packs/uploads Snap Store packages.
 
 ## API
 

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Homebrew install docs use the `homebrew-core` formula (`brew install mailtrap-local`), no tap needed
+
 ## [0.5.1] - 2026-11-16
 
 ### Changed
