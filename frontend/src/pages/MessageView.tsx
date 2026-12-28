@@ -227,7 +227,7 @@ export function MessageView() {
           className="mt-4"
           onClick={() => navigate('/', { replace: true })}
         >
-          Back to inbox
+          Back to sandbox
         </Button>
       </EmptyCard>
     )

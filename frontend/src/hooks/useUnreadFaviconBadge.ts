@@ -82,7 +82,7 @@ function paintBadge(baseImg: HTMLImageElement | null, count: number) {
   if (baseImg && baseImg.complete && baseImg.naturalWidth > 0) {
     ctx.drawImage(baseImg, 0, 0, CANVAS_SIZE, CANVAS_SIZE)
   } else {
-    ctx.fillStyle = '#22d172'
+    ctx.fillStyle = '#4c83ee'
     ctx.fillRect(0, 0, CANVAS_SIZE, CANVAS_SIZE)
   }
 

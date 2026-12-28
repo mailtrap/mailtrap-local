@@ -28,7 +28,7 @@ export function WebhookConnectDialog({ open, onOpenChange }: Props) {
       open={open}
       onOpenChange={onOpenChange}
       title="Configure Webhook"
-      lead="POST every newly-captured email to a URL you control — for CI tests, local automation, or piping into another tool. Payload mirrors the inbox API; signed with HMAC-SHA256 when a shared secret is set."
+      lead="POST every newly-captured email to a URL you control — for CI tests, local automation, or piping into another tool. Payload mirrors the sandbox API; signed with HMAC-SHA256 when a shared secret is set."
     >
       <Body onOpenChange={onOpenChange} />
     </ConnectionDialogShell>

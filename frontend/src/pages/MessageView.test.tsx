@@ -12,7 +12,7 @@
  *   - delete-confirm hits deleteMessage and navigates away
  *   - tab switching makes the right pane content visible
  *   - a 404 load / live 'destroyed' frame renders the friendly
- *     deleted state (not the raw error) with a way back to the inbox
+ *     deleted state (not the raw error) with a way back to the sandbox
  */
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { act, screen, waitFor } from '@testing-library/react'
@@ -344,19 +344,19 @@ describe('MessageView', () => {
       await screen.findByText(/This message was deleted/i),
     ).toBeInTheDocument()
     expect(
-      screen.getByRole('button', { name: 'Back to inbox' }),
+      screen.getByRole('button', { name: 'Back to sandbox' }),
     ).toBeInTheDocument()
     // The raw axios error string must not leak into the UI.
     expect(screen.queryByText(/AxiosError/)).not.toBeInTheDocument()
     expect(screen.queryByText(/status code 404/)).not.toBeInTheDocument()
   })
 
-  it("'Back to inbox' navigates away from the deleted message", async () => {
+  it("'Back to sandbox' navigates away from the deleted message", async () => {
     const user = userEvent.setup()
     mountWithFetchError(404)
     await screen.findByText(/This message was deleted/i)
 
-    await user.click(screen.getByRole('button', { name: 'Back to inbox' }))
+    await user.click(screen.getByRole('button', { name: 'Back to sandbox' }))
 
     // navigate('/') leaves the /message/:id route, unmounting the view.
     expect(
