@@ -1,0 +1,21 @@
+frontend/package.json
+  s_ec9923ba4aca7b::t_576451d181a83a 38-39,49
+frontend/package-lock.json
+  s_ec9923ba4aca7b::t_25e3a85b12ed12 33-34,44,2677-2679,2684,2698-2699,2708-2710,2716-2717,2726-2728,2732,2753-2755,2766-2768,2772,2780-2782,2786-2787,2796-2798,2806-2808,2812,2824,2828-2830,2834,3408-3410,3659-3661,3708-3710,4797-4799,4805-4808,5348-5350,5429-5431,5456-5458,6045-6047,6051-6057,6085-6090
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "716a5d7d8bbf21e0800f156774513e9ffa2cb6d5",
+  "prompts": {},
+  "sessions": {
+    "s_ec9923ba4aca7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69f2e0d8-dec7-418c-a44a-a79772f8315f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Klocek <marcin.klocek@railsware.com>"
+    }
+  }
+}
