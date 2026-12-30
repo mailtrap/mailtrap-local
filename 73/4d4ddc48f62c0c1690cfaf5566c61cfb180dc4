@@ -1,0 +1,33 @@
+CHANGELOG.md
+  s_ec9923ba4aca7b::t_4e1f3e6cebbae7 10-11,13-19
+README.md
+  s_ec9923ba4aca7b::t_5275ef2a6aa8e4 19,21,23
+SECURITY.md
+  s_ec9923ba4aca7b::t_39eed1e86e77e2 45
+frontend/src/components/connections/CloudConnectDialog.tsx
+  s_ec9923ba4aca7b::t_c035adcf89cd5a 127,131
+frontend/src/components/connections/WebhookConnectDialog.tsx
+  s_ec9923ba4aca7b::t_af8b69f276e950 31
+frontend/src/hooks/useUnreadFaviconBadge.ts
+  s_ec9923ba4aca7b::t_66b979f8087fc9 85
+frontend/src/pages/MessageView.test.tsx
+  s_ec9923ba4aca7b::t_68bcfd0c46cec7 15,347,354,359
+frontend/src/pages/MessageView.tsx
+  s_ec9923ba4aca7b::t_c6ab8b3fb95ae1 230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "734d4ddc48f62c0c1690cfaf5566c61cfb180dc4",
+  "prompts": {},
+  "sessions": {
+    "s_ec9923ba4aca7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "69f2e0d8-dec7-418c-a44a-a79772f8315f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Marcin Klocek <marcin.klocek@railsware.com>"
+    }
+  }
+}
