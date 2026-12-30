@@ -42,7 +42,7 @@ Because of that, the relevant threat model is narrow:
   two is an accepted trade-off for a single-user local tool.
 
 A finding is in scope if it lets someone do something the model above does
-**not** already permit — e.g. a cross-origin page reading the local inbox, a
+**not** already permit — e.g. a cross-origin page reading the local sandbox, a
 client on another machine getting past the same-machine check, email content
 escaping the preview sandbox into the app origin, or credentials leaking over
 the network. "The server has no auth when bound to `0.0.0.0`" is *not* a

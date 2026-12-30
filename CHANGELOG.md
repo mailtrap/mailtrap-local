@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Homebrew install docs use the `homebrew-core` formula (`brew install mailtrap-local`), no tap needed
+- "Back to inbox" button and webhook dialog say "sandbox" instead of "inbox"
+
+### Fixed
+
+- API token link in the cloud connect dialog no longer leads to a 404
+- Unread badge falls back to the new brand blue instead of the old green when the tab icon can't be loaded
 
 ## [0.5.1] - 2026-11-16
 

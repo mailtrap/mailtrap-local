@@ -16,11 +16,11 @@ A local **email sandbox + catcher** for **individual developers**. Runs on your 
 
 Browse caught messages, preview rendered HTML, and inspect client compatibility — all offline, on your machine.
 
-| Inbox + HTML preview | HTML Check | Getting started (code samples) |
+| Sandbox + HTML preview | HTML Check | Getting started (code samples) |
 |---|---|---|
-| ![Inbox with message list and HTML preview](docs/images/inbox.png) | ![HTML Check tab with market support and issue breakdown](docs/images/message-html-check.png) | ![Empty inbox with SMTP code samples for Node.js, Python, Ruby, and more](docs/images/code-samples.png) |
+| ![Sandbox with message list and HTML preview](docs/images/inbox.png) | ![HTML Check tab with market support and issue breakdown](docs/images/message-html-check.png) | ![Empty sandbox with SMTP code samples for Node.js, Python, Ruby, and more](docs/images/code-samples.png) |
 
-![Quick tour — browse the inbox, open a message, switch between HTML preview and HTML Check](docs/images/demo.gif)
+![Quick tour — browse the sandbox, open a message, switch between HTML preview and HTML Check](docs/images/demo.gif)
 
 ## What it is *not*
 

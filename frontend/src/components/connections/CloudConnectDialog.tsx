@@ -124,11 +124,11 @@ function Body({ onOpenChange }: { onOpenChange: (open: boolean) => void }) {
             Create one at{' '}
             <a
               className={fieldHintLink}
-              href="https://mailtrap.io/account/api-tokens"
+              href="https://mailtrap.io/settings/api-tokens"
               target="_blank"
               rel="noreferrer"
             >
-              mailtrap.io/account/api-tokens
+              mailtrap.io/settings/api-tokens
             </a>
             .
           </>
