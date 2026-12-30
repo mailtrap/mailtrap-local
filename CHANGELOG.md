@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-30
+
 ### Changed
 
 - Homebrew install docs use the `homebrew-core` formula (`brew install mailtrap-local`), no tap needed
@@ -114,6 +116,7 @@ Initial public release of Mailtrap Local — a local email sandbox and catcher f
 - YAML config overlay for pinning connection settings
 - Distribution via Homebrew tap, Docker (Docker Hub + GHCR), and GitHub Releases binaries (macOS + Linux)
 
+[0.5.2]: https://github.com/mailtrap/mailtrap-local/releases/tag/v0.5.2
 [0.5.1]: https://github.com/mailtrap/mailtrap-local/releases/tag/v0.5.1
 [0.5.0]: https://github.com/mailtrap/mailtrap-local/releases/tag/v0.5.0
 [0.4.1]: https://github.com/mailtrap/mailtrap-local/releases/tag/v0.4.1
